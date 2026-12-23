@@ -332,3 +332,8 @@ label:focus {
 #submap {
   margin-right: 8px;
 }
+
+#custom-clipboard {
+    padding: 0 8px;
+    color: @foreground;
+}

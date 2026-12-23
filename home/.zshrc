@@ -40,3 +40,5 @@ HISTSIZE=10000
 SAVEHIST=10000
 setopt appendhistory
 alias backup-dots="$HOME/cachyos-jakoolit-dotfiles/scripts/backup.sh"
+alias backup-private="$HOME/cachyos-private-dots/scripts/backup.sh"
+alias backup-ai="$HOME/cachyos-ai-dotfiles/scripts/backup.sh"

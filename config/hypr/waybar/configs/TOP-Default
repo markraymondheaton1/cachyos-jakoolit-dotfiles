@@ -48,7 +48,8 @@
 	],
 
 "modules-right": [
-	"tray",
+	"custom/clipboard",
+        "tray",
 	"network#speed",
 	"custom/separator#dot-line",
 	"group/mobo_drawer",
